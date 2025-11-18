@@ -1,0 +1,6 @@
+DAX FORMULAS:
+
+Attrition Rate = DIVIDE([Total Leavers],[Total Employees],0) 
+Avg Performance Rating = AVERAGE(HR_Analytics[PerformanceRating])
+Total Employees = COUNTROWS('HR_Analytics') 
+Total Leavers = CALCULATE(SUM(HR_Analytics[Is_Leaver]),'HR_Analytics'[Attrition]="Yes") 
